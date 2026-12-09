@@ -12,6 +12,8 @@ export const Route = createFileRoute("/products/")({
           "Explora toda la ropa de Youtumundial: hoodies, camisetas, joggers y accesorios.",
       },
       { property: "og:title", content: "Shop All — Ropa de Youtumundial" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       {
         property: "og:description",
         content: "Explora toda la ropa de Youtumundial.",

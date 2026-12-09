@@ -7,6 +7,10 @@ export const Route = createFileRoute("/search")({
     meta: [
       { title: "Buscar productos — Ropa de Youtumundial" },
       { name: "description", content: "Busca entre toda la ropa de Youtumundial." },
+      { property: "og:title", content: "Buscar productos — Ropa de Youtumundial" },
+      { property: "og:description", content: "Busca entre toda la ropa de Youtumundial." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   loader: () => fetchCatalog(),

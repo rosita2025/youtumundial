@@ -8,6 +8,14 @@ import { createFileRoute, redirect } from '@tanstack/react-router';
  * para que la página de confirmación muestre el número de pedido de Shopify.
  */
 export const Route = createFileRoute('/checkout_/success')({
+  head: () => ({ meta: [
+    { title: 'Payment Return — Youtumundial' },
+    { name: 'description', content: 'Return to your Youtumundial order confirmation.' },
+    { property: 'og:title', content: 'Payment Return — Youtumundial' },
+    { property: 'og:description', content: 'Return to your Youtumundial order confirmation.' },
+    { property: 'og:type', content: 'website' },
+    { name: 'twitter:card', content: 'summary_large_image' },
+  ] }),
   validateSearch: (
     search: Record<string, unknown>,
   ): { session_id?: string; free?: string; order?: string } => ({

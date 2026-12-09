@@ -27,7 +27,7 @@ function PrivacyPage() {
     <StaticPage
       title="Privacy Policy"
       intro="This policy outlines how Youtumundial handles your personal information with care and transparency."
-      updatedAt="July 29, 2026"
+      updatedAt="December 9, 2026"
     >
       <Section heading="What data we collect">
         <p>
@@ -46,7 +46,7 @@ function PrivacyPage() {
 
       <Section heading="How we use your data">
         <p>
-          We use your data solely to: prepare and ship your order, calculate shipping,
+          We use your data to: prepare and ship your order, calculate shipping,
           communicate the shipping status, synchronize the order with our dropshipping providers,
           answer inquiries, send you news if you accept the newsletter, and comply with
           accounting or legal obligations.
@@ -68,6 +68,38 @@ function PrivacyPage() {
           We use technical cookies necessary for the cart and session to function. You can
           block them from your browser, although in that case some store functions may
           stop operating correctly.
+        </p>
+      </Section>
+
+      <Section heading="Visit measurement and Whop advertising">
+        <p>
+          Lovable counts visits without identifying you and, if you accept analytics,
+          measures clicks. Whop receives permitted page-view events, page and referrer URLs,
+          advertising campaign parameters, and browser, device, and network information.
+          Whop may use cookies or similar identifiers to measure visits and advertising
+          performance, attribute results, and support advertising optimization.
+          Whop's SDK also records page exits, time spent, browser fingerprints, and
+          available advertising identifiers. We do not add lead or purchase events or
+          send your name, email, phone number, or payment details to Whop.
+        </p>
+        <p>
+          In the EU/EEA, UK, Switzerland, Canada, and when your region cannot be determined,
+          Whop stays off until you accept advertising. Elsewhere it may run unless you
+          refuse or your browser sends Global Privacy Control. In Canada outside Quebec,
+          services controlled only through Google Consent Mode may run before a choice;
+          Whop still waits for acceptance. Ad clicks and impressions on advertising
+          platforms can be counted independently of these website choices.
+        </p>
+        <p>
+          Use Cookie settings at the bottom of any page to change analytics and Whop
+          advertising choices. Rejection blocks Whop everywhere. Withdrawal stops its
+          tracking by refreshing pages where it was already loaded, including other open
+          tabs. Later acceptance measures new visits, not previously blocked ones.
+          Your choices, timestamps, and the notice version are stored on your device;
+          acceptance lasts up to 365 days and rejection is asked again after 183 days,
+          without automatically restarting tracking. Clearing browser storage removes
+          these records. These controls cover Lovable analytics and this Whop installation;
+          existing Meta Pixel and server-side Meta integration are not changed by this installation.
         </p>
       </Section>
 

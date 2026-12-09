@@ -10,6 +10,9 @@ import {
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 import { fbEvent } from "@/lib/facebook-pixel";
+import { CookieConsent } from "@/components/privacy/CookieConsent";
+import { WhopPixel } from "@/components/privacy/WhopPixel";
+import consentDefaults from "@/lib/consent-defaults.js?raw";
 
 import appCss from "../styles.css?url";
 import { CartProvider } from "@/context/CartContext";
@@ -79,6 +82,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   head: () => ({
+    scripts: [{ children: consentDefaults }],
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
@@ -128,7 +132,9 @@ function RootShell({ children }: { children: ReactNode }) {
         <HeadContent />
       </head>
       <body>
-        {children}
+        <div id="storefront-content">{children}</div>
+        <CookieConsent />
+        <WhopPixel />
         <Scripts />
       </body>
     </html>

@@ -7,6 +7,15 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { AlertCircle, CheckCircle2, XCircle, ShieldAlert, Key } from 'lucide-react';
 
 export const Route = createFileRoute('/admin/diagnostico')({
+  head: () => ({ meta: [
+    { title: 'Shopify Diagnostics — Youtumundial' },
+    { name: 'description', content: 'Youtumundial Shopify integration status.' },
+    { property: 'og:title', content: 'Shopify Diagnostics — Youtumundial' },
+    { property: 'og:description', content: 'Youtumundial Shopify integration status.' },
+    { property: 'og:type', content: 'website' },
+    { name: 'twitter:card', content: 'summary_large_image' },
+    { name: 'robots', content: 'noindex' },
+  ] }),
   component: ShopifyDiagnostics,
 });
 
